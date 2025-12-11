@@ -1,0 +1,16 @@
+ 1027  make clean\nrm -f user/usertests.o\nrm -f user/*.o\nrm -f kernel/*.o\nrm -f *.o
+ 1028  make qemu\n
+ 1029  git reset --hard HEAD\ngit clean -fd\nmake clean\nmake qemu\n
+ 1030  git branch\nls user | grep sleep
+ 1031  cd ~\nrm -rf xv6-labs-2023\n
+ 1032  git clone git://g.csail.mit.edu/xv6-labs-2023\ncd xv6-labs-2023\n
+ 1033  git checkout util\n
+ 1034  make clean\n
+ 1035  make qemu\n
+ 1036  cd ~/xv6-labs-2023\nopen user/usertests.c\n
+ 1037  make clean\nmake qemu\n
+ 1038  cd ~/xv6-labs-2023/user
+ 1039  touch sleep.c\nopen sleep.c
+ 1040  cd ~/xv6-labs-2023\nopen Makefile\n
+ 1041  make qemu\n
+ 1042  cd ~/xv6-labs-2023\n./grade-lab-util sleep\n
