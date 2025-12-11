@@ -1,0 +1,16 @@
+ 1002  ls -latr\nmkdir cs149\ncd cs149
+ 1003  ls -latr\nmkdir cs149\ncd cs149
+ 1004  ls -latr
+ 1005  cd ..
+ 1006  cd ..
+ 1007  cd ..
+ 1008  clear
+ 1009  pwd\ncd ~\ncd Desktop\nls -latr
+ 1010  mkdir cs149\ncd cs149
+ 1011  git init
+ 1012  git remote add origin https://github.com/2006-sk/cs149.git
+ 1013  mkdir WS_bonus
+ 1014  cd WS_bonus\nwget -O out.pdf https://tinyurl.com/yy94jltt
+ 1015  cd WS_bonus
+ 1016  ls
+ 1017  curl -L https://tinyurl.com/yy94jltt -o out.pdf\n
